@@ -1,0 +1,5 @@
+boto3==1.42.63
+dbt-bigquery==1.11.1
+pandas==3.0.1
+pyarrow==23.0.1
+pyspark==3.5.8
